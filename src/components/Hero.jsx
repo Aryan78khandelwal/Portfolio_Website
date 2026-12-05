@@ -42,7 +42,7 @@ const Hero = () => {
             View Projects
           </a>
           <a
-            href="/resume.pdf"
+            href="/resume2.0.pdf"
             target="_blank"
             rel="noopener noreferrer"
             data-cursor="hover"
